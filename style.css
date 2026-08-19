@@ -1,0 +1,146 @@
+/* 1. Global Reset & Page Alignment */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background-color: #ffd6e7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* 2. Box Model & Card Container */
+.profile-card {
+  background-color: #fff8fb;
+  width: 320px;
+  padding: 32px 24px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* 3. Image Styling */
+.avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #e0e7ff;
+  margin-bottom: 16px;
+}
+
+/* 4. Typography & Spacing */
+.name {
+  font-size: 1.25rem;
+  color: #1f2937;
+  margin-bottom: 4px;
+}
+
+.title {
+  font-size: 0.875rem;
+  color: #4f46e5;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.bio {
+  font-size: 0.875rem;
+  color: #6b7280;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+/* 5. Flexbox: Skill Badges */
+.skills {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.badge {
+  background-color: #fce4ec;
+  color: #8e4a68;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 7px 13px;
+  border-radius: 20px;
+  border: 1px solid #f7c8d8;
+  transition: all 0.25s ease;
+}
+.badge:hover {
+  background-color: #d9c2ff;
+  color: #5b4275;
+  box-shadow: 0 5px 10px rgba(160, 120, 190, 0.2);
+  transform: translateY(-3px);
+}
+
+/* 6. Flexbox & Interactivity: Buttons */
+.actions {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  flex: 1;
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: 8px;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-primary {
+  background-color: #4f46e5;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: #d989a7;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(220, 130, 160, 0.25);
+}
+
+.btn-secondary {
+  background-color: #ffffff;
+  color: #374151;
+  border: 1px solid #d1d5db;
+}
+
+.btn-secondary:hover {
+  background-color: #d9c2ff;
+  border-color: #c5a9ed;
+  transform: translateY(-3px);
+}
+
+.avatar-container {
+  position: relative;
+  display: inline-block;
+}
+
+.status {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  background-color: #7ed99a;
+  border: 3px solid white;
+  border-radius: 50%;
+  bottom: 18px;
+  right: 2px;
+}
+
+.avatar {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.avatar:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 18px rgba(220, 130, 160, 0.3);
+}
